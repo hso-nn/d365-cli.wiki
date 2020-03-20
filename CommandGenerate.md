@@ -6,8 +6,10 @@ hso-d365 generate <schematic> [name]
 ```
 
 ### Description
-CLI Command 'generate' generates schematics. Spaces are not allowed in the project name.
-You will be asked for some information. Make sure the solution and publisher name matches exactly the ones in your D365 environment.
+CLI Command 'generate' generates schematics. The following schematics are supported:
+1. [Entity](GenerateEntity)
+2. [Webresource](GenerateWebresource)
+3. [LicenseValidator](GenerateLicenseValidator)
 
 ### Help
 Use command
@@ -15,7 +17,8 @@ Use command
 hso-d365 generate --help
 ```
 
-### Example
+### Examples
 ```powershell
-hso-d365 new myFirstProject
+hso-d365 generate Entity Account
+hso-d365 generate Webresource MyFirstWebresource
 ```

@@ -9,20 +9,20 @@ hso-d365 generate Entity [name]
 CLI Command 'generate Entity' generates an Entity.
 An entry will be added for the webpack.config.js file.
 
-## Generated files
+### Generated files
 Following files will be generated:
 1. src/[name]/[name].form.ts
 2. src/[name]/[name].model.ts
 3. src/[name]/[name].service.ts
 4. src/[name]/[name].ts
 
-# [name].ts
+### [name].ts
 This is the root file. It mentions the function you have to add to your D365 form or ribbon:
 * onLoad function for your form (take care to check the 'pass formcontext' checkbox)
 * myRibbonMethod for your ribbon
 Normally you don't touch this file that much.
 
-# [name].form.ts
+### [name].form.ts
 This is the file for form logic. The onLoad is the starting point for all your business logic.
 ```typescript
 import {Translation} from '../translation/Translation';
@@ -49,7 +49,7 @@ export class AccountForm {
 }
 ```
 
-# [name].model.ts
+### [name].model.ts
 This file contains all fields/NavigationPropertyNames for the odata query. The [name].service.ts class needs it.
 ```typescript
 export interface AccountModel extends Model {
@@ -58,7 +58,7 @@ export interface AccountModel extends Model {
 }
 ```
 
-# [name].service.ts
+### [name].service.ts
 This file wraps the Xrm.WebApi methods and also knows the logicalName. Normally you use the Service class in your Form class instead of using the WebApi class directly.
 See more about [WebApi](WebApi).
 Here you can add [name] Entity specific API calls and actions.

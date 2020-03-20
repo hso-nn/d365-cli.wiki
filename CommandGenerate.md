@@ -2,7 +2,7 @@
 
 ### Command
 ```powershell
-hso-d365 generate <schematic>
+hso-d365 generate <schematic> [name]
 ```
 
 ### Description

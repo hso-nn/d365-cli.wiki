@@ -6,12 +6,12 @@ When a project is created it contains resources for translations:
 2. src/translation/Translation.ts
 3. Command/script for extraction
 
-### 
+### Extraction
 Running the [xi18n command](CommandXi18n) or running
 ```powershell 
 npm run i18next-scanner
 ```
-will extract translations from all Translation.translate invocations.
+will extract translations from all Translation.translate invocations and puts them in src/translation/locales/1033.json, etc.
 
 ```typescript
 import {Translation} from '../translation/Translation';

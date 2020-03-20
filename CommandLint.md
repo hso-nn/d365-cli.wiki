@@ -5,20 +5,19 @@
 hso-d365 lint
 ```
 
+### Configuration
+The project contains a .eslintrc.json file for linting configurations. We recommend to use the recommendations as much as possible.
+
 ### Description
-CLI Command 'lint' generates schematics. The following schematics are supported:
-1. [Entity](GenerateEntity)
-2. [Webresource](GenerateWebresource)
-3. [LicenseValidator](GenerateLicenseValidator)
+CLI Command 'lint' does linting on the project.
 
 ### Help
 Use command
 ```powershell
-hso-d365 generate --help
+hso-d365 lint --help
 ```
 
 ### Examples
 ```powershell
-hso-d365 generate Entity Account
-hso-d365 generate Webresource MyFirstWebresource
+hso-d365 lint
 ```

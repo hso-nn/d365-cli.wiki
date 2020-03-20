@@ -59,9 +59,9 @@ export interface AccountModel extends Model {
 ```
 
 ### [name].service.ts
-This file wraps the Xrm.WebApi methods and also knows the logicalName. Normally you use the Service class in your Form class instead of using the WebApi class directly.
+This file wraps the Xrm.WebApi methods and also knows the logicalName. Here you can add [name] Entity specific API calls and actions. Normally you use the Service class in your Form class instead of using the WebApi class directly.
 See more about [WebApi](WebApi).
-Here you can add [name] Entity specific API calls and actions.
+
 
 ### Help
 Use command

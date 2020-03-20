@@ -13,8 +13,8 @@ An entry will be added for the webpack.config.js file.
 Following files will be generated:
 1. src/[name]/[name].ts
 2. src/[name]/[name].form.ts
-3. src/[name]/[name].service.ts
-4. src/[name]/[name].model.ts
+3. src/[name]/[name].model.ts
+4. src/[name]/[name].service.ts
 
 ### [name].ts
 This is the root file. It mentions the function you have to add to your D365 form or ribbon:

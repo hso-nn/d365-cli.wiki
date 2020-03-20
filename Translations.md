@@ -13,6 +13,7 @@ npm run i18next-scanner
 ```
 will extract translations from all Translation.translate invocations and puts them in src/translation/locales/1033.json, etc.
 
+### Example
 ```typescript
 import {Translation} from '../translation/Translation';
 

@@ -1,4 +1,4 @@
-# CLI Command <new>
+# CLI Command new
 
 ### Command
 ```powershell

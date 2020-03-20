@@ -6,13 +6,13 @@ hso-d365 generate <schematic> [name]
 ```
 
 ### Description
-CLI Command 'new' creates a new project. Spaces are not allowed in the project name.
+CLI Command 'generate' generates schematics. Spaces are not allowed in the project name.
 You will be asked for some information. Make sure the solution and publisher name matches exactly the ones in your D365 environment.
 
 ### Help
 Use command
 ```powershell
-hso-d365 new --help
+hso-d365 generate --help
 ```
 
 ### Example

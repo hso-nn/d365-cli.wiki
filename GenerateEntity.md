@@ -43,10 +43,11 @@ hso-d365 generate Entity --help
 ```typescript
 import {Translation} from '../translation/Translation';
 import {AccountService} from './Account.service';
+import {AccountModel} from './Account.model';
 
 export class EntityForm {
     static async onLoad(executionContext: Xrm.Events.EventContext): Promise<void> {
-        const accounts = await AccountService.retrieveMultipleRecords({
+        const accounts: AccountModel[] = await AccountService.retrieveMultipleRecords({
             select: ['name', 'description'],
             filters: [{
                 type: 'and',

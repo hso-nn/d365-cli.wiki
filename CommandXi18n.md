@@ -2,7 +2,7 @@
 
 ### Command
 ```powershell
-hso-d365 i18n
+hso-d365 xi18n
 ```
 
 ### Description
@@ -12,11 +12,10 @@ See [i18next-scanner](https://github.com/i18next/i18next-scanner) for more infor
 ### Help
 Use command
 ```powershell
-hso-d365 xi18n
+hso-d365 xi18n --help
 ```
 
 ### Examples
 ```powershell
-hso-d365 generate Entity Account
-hso-d365 generate Webresource MyFirstWebresource
+hso-d365 xi18n
 ```

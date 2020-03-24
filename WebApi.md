@@ -8,8 +8,9 @@ Data methods are used by the [Generated Entity Service class](GenerateEntity). U
 
 ### retrieveMultipleRecords
 #### params
-* test1
-* test2
+* entityLogicalName: string
+* options: [MultipleSystemQueryOptions](MultipleSystemQueryOptions)
+* maxPageSize?: number
 
 ```TypeScript
 const options: MultipleSystemQueryOptions = {select: ['name']},

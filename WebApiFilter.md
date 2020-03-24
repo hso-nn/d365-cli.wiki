@@ -1,6 +1,6 @@
 # Filter interface
 
-The filter interface wraps the complex, hard to read and hard to write [$filter](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi/retrievemultiplerecords).
+The Filter interface wraps the complex, hard to read and hard to write [$filter](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi/retrievemultiplerecords).
 
 It uses [Condition](WebApiCondition).
 

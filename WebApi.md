@@ -2,7 +2,7 @@
 The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi). It stays as close to the [Xrm.WebApi](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi) as possible without unneeded special logic, etc.
 
 # List of methods
-* [retrieveMultipleRecords(#retrieveMultipleRecords)
+* [retrieveMultipleRecords](#retrieveMultipleRecords)
 * [retrieveRecord](#retrieveRecord)
 * [updateRecord](#updateRecord)
 * [createRecord](#createRecord)

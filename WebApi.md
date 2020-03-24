@@ -8,6 +8,7 @@ The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us
 * [createRecord](#createRecord)
 * [upsertRecord](#upsertRecord)
 * [count](#count)
+* [executeAction](#executeAction)
 
 ## Data methods
 Data methods are used by the [Generated Entity Service class](GenerateEntity). Use that class instead of the WebApi data methods.
@@ -97,4 +98,15 @@ const filters: Filter[] = [{
       }],
       nrAccounts = await WebApi.count('account', filters),
       nrAccounts = await AccountService.count(filters); // Recommended
+```
+
+### executeAction
+#### params
+* actionName: string
+* data?: any
+* entityLogicalName?: string
+* id?: string
+
+```TypeScript
+const me = await WebApi.executeAction('WhoAmI');
 ```

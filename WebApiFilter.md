@@ -12,3 +12,14 @@ export interface Filter {
     filters?: Filter[];
 }
 ```
+
+## Example
+```TypeScript
+const filters: Filter[] = [{
+          conditions: [{
+              attribute: 'name',
+              value: 'accountName'
+          }]
+      }],
+      account = await AccountService.count(filters);
+```

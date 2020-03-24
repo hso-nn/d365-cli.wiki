@@ -49,7 +49,7 @@ const entity = formContext.data.entity,
       id = entity.getId(),
       model = {
           accountid: id,
-          name: 'accountName
+          name: 'accountName'
       },
       account = await WebApi.upsertRecord('account', model),
       account = await AccountService.upsertRecord(model); // Recommended

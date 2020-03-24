@@ -89,6 +89,6 @@ const filters: Filter[] = [{
               value: 'accountName'
           }]
       }],
-      account = await WebApi.count('account', filters),
-      account = await AccountService.count(filters); // Recommended
+      nrAccounts = await WebApi.count('account', filters),
+      nrAccounts = await AccountService.count(filters); // Recommended
 ```

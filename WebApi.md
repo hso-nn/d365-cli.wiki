@@ -1,7 +1,8 @@
 # WebApi
 The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi). It stays as close to the [Xrm.WebApi](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-webapi) as possible without unneeded special logic, etc.
 
-
+# List of methods
+* [count](#count)
 
 ## Data methods
 Data methods are used by the [Generated Entity Service class](GenerateEntity). Use that class instead of the WebApi data methods.

@@ -10,9 +10,6 @@ The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us
 * [count](#count)
 * [executeAction](#executeAction)
 
-## Data methods
-Data methods are used by the [Generated Entity Service class](GenerateEntity). Use that class instead of the WebApi data methods.
-
 ### retrieveMultipleRecords
 #### params
 * entityLogicalName: string

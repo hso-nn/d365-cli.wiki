@@ -28,7 +28,7 @@ const entity = formContext.data.entity,
       id = entity.getId(),
       model: AccountModel = {
           accountid: id,
-          name: 'updatedName
+          name: 'updatedName'
       },
       account = await WebApi.updateRecord('account', id, model),
       account = await AccountService.updateRecord(id, model); // Recommended
@@ -58,7 +58,7 @@ const entity = formContext.data.entity,
 ### count
 ```TypeScript
 const entity = formContext.data.entity,
-      filters: [Filter](WebApiFilter)[] = [{
+      filters: <a href="WebApiFilter">Filter</a>[] = [{
           conditions: [{
               attribute: 'name',
               value: 'accountName'

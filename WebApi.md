@@ -19,6 +19,11 @@ const options: MultipleSystemQueryOptions = {select: ['name']},
 ```
 
 ### retrieveRecord
+#### params
+* entityLogicalName: string
+* id: string
+* options: [SystemQueryOptions](SystemQueryOptions)
+
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
@@ -28,6 +33,11 @@ const entity = formContext.data.entity,
 ```
 
 ### updateRecord
+#### params
+* entityLogicalName: string
+* id: string
+* model: [Model](GenerateEntity)
+
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
@@ -40,6 +50,9 @@ const entity = formContext.data.entity,
 ```
 
 ### createRecord
+#### params
+* entityLogicalName: string
+* model: [Model](GenerateEntity)
 ```TypeScript
 const entity = formContext.data.entity,
       model: AccountModel = {
@@ -49,6 +62,10 @@ const entity = formContext.data.entity,
       account = await AccountService.createRecord(model); // Recommended
 ```
 ### upsertRecord
+#### params
+* entityLogicalName: string
+* model: [Model](GenerateEntity)
+
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
@@ -61,6 +78,10 @@ const entity = formContext.data.entity,
 ```
 
 ### count
+#### params
+* entityLogicalName: string
+* filters: [Filter](WebApiFilter)[]
+
 ```TypeScript
 const entity = formContext.data.entity,
       filters: Filter[] = [{

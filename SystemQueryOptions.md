@@ -4,7 +4,7 @@ The SystemQueryOptions interface wraps the complex, hard to read and hard to wri
 
 ## Select
 The select is an array of Entity field names. When the field name is a lookup, the code will automatically rewrite to:
-_<fieldname>_value.
+_fieldname_value.
 
 ## Expands
 The expand is an array of NavigationPropertyNames. Those are a little bit hard to find. Most times they are equal to the Schema Name and otherwise use <yourenvironment url>/api/data/v9.1/$metadata to find the matching <NavigationProperty/>.

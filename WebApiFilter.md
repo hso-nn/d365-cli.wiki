@@ -21,7 +21,7 @@ const filters: Filter[] = [{
               value: 'accountName'
           }]
       }],
-      account = await AccountService.count(filters);
+      nrAccounts = await AccountService.count(filters);
 ```
 
 ## Example or Filter
@@ -36,7 +36,7 @@ const filters: Filter[] = [{
               value: 'some description'
           }]
       }],
-      account = await AccountService.count(filters);
+      nrAccounts = await AccountService.count(filters);
 ```
 
 ## Example multiple Filter
@@ -52,7 +52,7 @@ const filters: Filter[] = [{
               value: 'some description'
           }]
       }]
-      account = await AccountService.count(filters);
+      nrAccounts = await AccountService.count(filters);
 ```
 
 ## Example nested Filter
@@ -69,5 +69,5 @@ const filters: Filter[] = [{
               }]
           }]
       }],
-      account = await AccountService.count(filters);
+      nrAccounts = await AccountService.count(filters);
 ```

@@ -16,3 +16,51 @@ export interface MultipleSystemQueryOptions extends SystemQueryOptions {
     top?: number;
 }
 ```
+
+## Example Select
+```TypeScript
+const options: MultipleSystemQueryOptions = {
+          select: ['name']
+      },
+      accounts = await AccountService.retrieveMultipleRecords(options);
+console.log(accounts[0].name);
+```
+
+## Example Expand
+```TypeScript
+const options: MultipleSystemQueryOptions = {
+          select: ['name'],
+          expands: [{
+              attribute: 'owninguser',
+              select: ['firstname']
+          }]
+      },
+      accounts = await AccountService.retrieveMultipleRecords(options);
+console.log(account[0].owninguser.firstname);
+```
+
+## Example Top
+```TypeScript
+const options: MultipleSystemQueryOptions = {
+          select: ['name'],
+          top: 5
+      },
+      accounts = await AccountService.retrieveMultipleRecords(options);
+console.log(accounts.length); // <= 5
+```
+
+## Example Orders
+```TypeScript
+const options: MultipleSystemQueryOptions = {
+          select: ['name'],
+          orders: [{
+              attribute: 'name',
+              order: 'desc'
+          }]
+      },
+      accounts = await AccountService.retrieveMultipleRecords(options);
+console.log(accounts.length); // <= 5
+```
+
+## Example Filters
+See [Filter examples](WebApiFilter).

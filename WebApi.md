@@ -7,6 +7,10 @@ The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us
 Data methods are used by the [Generated Entity Service class](GenerateEntity). Use that class instead of the WebApi data methods.
 
 ### retrieveMultipleRecords
+#### params
+* test1
+* test2
+
 ```TypeScript
 const options: MultipleSystemQueryOptions = {select: ['name']},
       accounts = await WebApi.retrieveMultipleRecords('account', options),

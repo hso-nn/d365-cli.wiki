@@ -9,6 +9,7 @@ The WebApi is a wrapper around the [Xrm.WebApi](https://docs.microsoft.com/en-us
 * [upsertRecord](#upsertRecord)
 * [count](#count)
 * [executeAction](#executeAction)
+* [disassociateEntity](#disassociateEntity)
 
 ### retrieveMultipleRecords
 #### params
@@ -106,4 +107,16 @@ const filters: Filter[] = [{
 
 ```TypeScript
 const me = await WebApi.executeAction('WhoAmI');
+```
+
+### disassociateEntity
+See [Associate and disassociate entities](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/webapi/associate-disassociate-entities-using-web-api)
+#### params
+* entityLogicalName: string
+* id: string
+* relAttribute: string
+* relId?: string
+
+```TypeScript
+const result: XMLHttpRequest = await WebApi.disassociateEntity('account', '00000000-0000-0000-0000-000000000002', 'customerid', '00000000-0000-0000-0000-000000000001');
 ```

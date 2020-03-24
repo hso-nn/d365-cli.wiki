@@ -25,3 +25,10 @@ export interface AnnotationModel extends Model {
     versionnumber?: string;
 }
 ```
+## Example
+```TypeScript
+const entity = formContext.data.entity,
+      annotation = await AnnotationService.parseAnnotation(blob, 'MyFilename.png', entity.getId(), entity.getEntityName());
+await  AnnotationService.upsertRecord(annotation);
+```
+

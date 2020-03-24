@@ -5,4 +5,5 @@ Welcome to the d365-cli wiki!
 3. WebApi (todo)
 4. [Translations](Translations)
 5. [Annotation](Annotation)
-6. [Advanced Programming](AdvancedProgramming)
+6. [Form Util](FormUtil)
+7. [Advanced Programming](AdvancedProgramming)

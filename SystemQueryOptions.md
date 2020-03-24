@@ -8,6 +8,7 @@ _<fieldname>_value.
 
 ## Expands
 The expand is an array of NavigationPropertyNames. Those are a little bit hard to find. Most times they are equal to the Schema Name and otherwise use <yourenvironment url>/api/data/v9.1/$metadata to find the matching <NavigationProperty/>.
+A nested expand is not possible due to D365 restriction.
 
 ```TypeScript
 interface Expand {

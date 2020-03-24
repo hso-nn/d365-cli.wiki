@@ -8,7 +8,7 @@ hso-d365 generate Webresource [name]
 ### Description
 CLI Command 'generate Webresource [name]' generates a Webresource. Via a prompt a template can be choosen:
 * HTML
-* React [State hook](https://reactjs.org/docs/hooks-state.html)
+* React
 
 An entry will be added for the webpack.config.js file.
 
@@ -36,7 +36,7 @@ export function onLoad(): void {
 }
 ```
 
-### React template [name].ts
+### React template [name].ts using [State hook](https://reactjs.org/docs/hooks-state.html)
 ```typescript
 import ReactDom from 'react-dom';
 import './[name].scss';

@@ -19,3 +19,27 @@ interface Condition {
     value?: any;
 }
 ```
+
+## Example simple Condition
+```TypeScript
+const filters: Filter[] = [{
+          conditions: [{
+              attribute: 'someField',
+              operator: 'lt'
+              value: 10
+          }]
+      }],
+      account = await AccountService.count(filters);
+```
+
+## Example Query Function
+```TypeScript
+const filters: Filter[] = [{
+          conditions: [{
+              attribute: 'someField',
+              operator: 'between'
+              value: [10, 20]
+          }]
+      }],
+      account = await AccountService.count(filters);
+```

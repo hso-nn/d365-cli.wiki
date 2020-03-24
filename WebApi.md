@@ -83,8 +83,7 @@ const entity = formContext.data.entity,
 * filters: [Filter](WebApiFilter)[]
 
 ```TypeScript
-const entity = formContext.data.entity,
-      filters: Filter[] = [{
+const filters: Filter[] = [{
           conditions: [{
               attribute: 'name',
               value: 'accountName'

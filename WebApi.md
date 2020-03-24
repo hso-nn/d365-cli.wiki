@@ -8,7 +8,7 @@ Data methods are used by the [Generated Entity Service class](GenerateEntity). U
 
 ### retrieveMultipleRecords
 ```TypeScript
-const options: MultipleSystemQueryOptions = {select: ['name']},
+const options: [MultipleSystemQueryOptions](MultipleSystemQueryOptions) = {select: ['name']},
       accounts = await WebApi.retrieveMultipleRecords('account', options),
       accounts = await AccountService.retrieveMultipleRecords(options); // Recommended
 ```
@@ -17,7 +17,7 @@ const options: MultipleSystemQueryOptions = {select: ['name']},
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
-      options: SystemQueryOptions = {select: ['name']},
+      options: [SystemQueryOptions](SystemQueryOptions) = {select: ['name']},
       account = await WebApi.retrieveRecord('account', id, options),
       account = await AccountService.retrieveRecord(id, options); // Recommended
 ```
@@ -58,7 +58,7 @@ const entity = formContext.data.entity,
 ### count
 ```TypeScript
 const entity = formContext.data.entity,
-      filters: Filter[] = [{
+      filters: [Filter](WebApiFilter)[] = [{
           conditions: [{
               attribute: 'name',
               value: 'accountName'

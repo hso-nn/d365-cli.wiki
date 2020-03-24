@@ -13,12 +13,60 @@ export interface Filter {
 }
 ```
 
-## Example
+## Example simple Filter
 ```TypeScript
 const filters: Filter[] = [{
           conditions: [{
               attribute: 'name',
               value: 'accountName'
+          }]
+      }],
+      account = await AccountService.count(filters);
+```
+
+## Example or Filter
+```TypeScript
+const filters: Filter[] = [{
+          type: 'or',
+          conditions: [{
+              attribute: 'name',
+              value: 'accountName'
+          }, {
+              attribute: 'description',
+              value: 'some description'
+          }]
+      }],
+      account = await AccountService.count(filters);
+```
+
+## Example multiple Filter
+```TypeScript
+const filters: Filter[] = [{
+          conditions: [{
+              attribute: 'name',
+              value: 'accountName'
+          }]
+      }, {
+          conditions: [{
+              attribute: 'description',
+              value: 'some description'
+          }]
+      }]
+      account = await AccountService.count(filters);
+```
+
+## Example nested Filter
+```TypeScript
+const filters: Filter[] = [{
+          conditions: [{
+              attribute: 'name',
+              value: 'accountName'
+          }],
+          filters: [{
+              conditions: [{
+                  attribute: 'description',
+                  value: 'some description'
+              }]
           }]
       }],
       account = await AccountService.count(filters);

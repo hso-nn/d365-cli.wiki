@@ -119,7 +119,7 @@ See [Associate and disassociate entities](https://docs.microsoft.com/en-us/power
 
 ```TypeScript
 const result: XMLHttpRequest = await WebApi.disassociateEntity(
-        'account', '00000000-0000-0000-0000-000000000002',
-        'customerid', '00000000-0000-0000-0000-000000000001'
-    );
+          'account', '00000000-0000-0000-0000-000000000002',
+          'customerid', '00000000-0000-0000-0000-000000000001'
+      );
 ```

@@ -9,6 +9,7 @@ hso-d365 generate Webresource [name]
 CLI Command 'generate Webresource [name]' generates a Webresource. Via a prompt a template can be choosen:
 * HTML
 * React [State hook](https://reactjs.org/docs/hooks-state.html)
+
 An entry will be added for the webpack.config.js file.
 
 ### Generated files

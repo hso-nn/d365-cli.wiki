@@ -8,38 +8,51 @@ Data methods are used by the [Generated Entity Service class](GenerateEntity). U
 
 ### retrieveMultipleRecords
 ```TypeScript
-const accounts = await WebApi.retrieveMultipleRecords('account', {select: ['name']});
-const accounts = await AccountService.retrieveMultipleRecords({select: ['name']}); // Recommended
+const options: MultipleSystemQueryOptions = {select: ['name']},
+      accounts = await WebApi.retrieveMultipleRecords('account', options),
+      accounts = await AccountService.retrieveMultipleRecords(options); // Recommended
 ```
 
 ### retrieveRecord
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
-      account = await WebApi.retrieveRecord('account', id, {select: ['name']}),
-      account = await AccountService.retrieveRecord(id, {select: ['name']}); // Recommended
+      options: SystemQueryOptions = {select: ['name']},
+      account = await WebApi.retrieveRecord('account', id, options),
+      account = await AccountService.retrieveRecord(id, options); // Recommended
 ```
 
 ### updateRecord
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
-      account = await WebApi.updateRecord('account', id, {accountid: id, name: 'updatedName}),
-      account = await AccountService.updateRecord(id, {accountid: id, name: 'updatedName'}); // Recommended
+      model: AccountModel = {
+          accountid: id,
+          name: 'updatedName
+      },
+      account = await WebApi.updateRecord('account', id, model),
+      account = await AccountService.updateRecord(id, model); // Recommended
 ```
 
 ### createRecord
 ```TypeScript
 const entity = formContext.data.entity,
-      account = await WebApi.createRecord('account', {name: 'accountName}),
-      account = await AccountService.createRecord({name: 'accountName'}); // Recommended
+      model: AccountModel = {
+          name: 'accountName'
+      },
+      account = await WebApi.createRecord('account', model),
+      account = await AccountService.createRecord(model); // Recommended
 ```
 ### upsertRecord
 ```TypeScript
 const entity = formContext.data.entity,
       id = entity.getId(),
-      account = await WebApi.upsertRecord('account', {accountid: id, name: 'accountName}),
-      account = await AccountService.upsertRecord({accountid: id, name: 'accountName'}); // Recommended
+      model = {
+          accountid: id,
+          name: 'accountName
+      },
+      account = await WebApi.upsertRecord('account', model),
+      account = await AccountService.upsertRecord(model); // Recommended
 ```
 
 ### count

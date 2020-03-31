@@ -8,7 +8,7 @@ npm install -g @hso/d365-cli
 ### Prerequisites
 * Please have [Node](https://nodejs.org/en/) installed
 * When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE
-    * Please install Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint)
+    * Please have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed
     * In Visual Studio Code extensions list right-click ESLint extension and click 'Configure Extension Settings'
      * Add following configuration:
      ```json

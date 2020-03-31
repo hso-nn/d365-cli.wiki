@@ -8,7 +8,7 @@ hso-d365 new <project>
 ### Description
 CLI Command 'new' creates a new project. Spaces are not allowed in the project name.
 You will be asked for some information. Make sure the solution and publisher name matches exactly the ones in your D365 environment.
-A new folder <project>/Webresources will be created. The Webresources folder will be your project root. Execute other CLI command from there.
+A new folder <project>/Webresources will be created. The Webresources folder will be your project root. Execute other CLI commands from there.
 
 ### Help
 Use command

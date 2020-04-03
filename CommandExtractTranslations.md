@@ -10,8 +10,7 @@ hso-d365 extract
 You project crm.json file contains a setting for translation:
 1. resx (default)
 
-This one is recommended since it uses [Xrm.Utility.getResourceString](https://docs.microsoft.com/en-us/powerapps/developer/model-driven-apps/clientapi/reference/xrm-utility/getresourcestring) under the hood. 
-When running the extractTranslations command a src/translation/locales/locales.resx file will be generated if not there.
+A file src/translations/locales/locales.resx will be generated/updated.
 Please duplicate and rename for each required language to filenames like locales.1033.resx. When running the extractTranslations command again, all resx file keys will be updated.
 
 2. i18n
@@ -21,7 +20,6 @@ See [i18next-scanner](https://github.com/i18next/i18next-scanner) for more infor
 
 ### Description
 CLI Command 'extractTranslations' extracts all translation from project TypeScript files.
-The TypeScript files using translations, needs to specify all translation files as [dependencies](https://docs.microsoft.com/en-us/dynamics365/customerengagement/on-premises/developer/web-resource-dependencies). The [Deploy command](CommandDeploy) will do this job for you.
 
 ### Help
 Use command

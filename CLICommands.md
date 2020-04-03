@@ -8,7 +8,8 @@ hso-d365 <command> [options]
 List of commands:
 1. [new](CommandNew)
 2. [generate](CommandGenerate)
-3. [xi18n](CommandXi18n)
+3. [extractTranslations](CommandExtractTranslations)
+3. [xi18n](CommandXi18n) (Obsolete)
 4. [lint](CommandLint)
 5. [build](CommandBuild)
 6. [deploy](CommandDeploy)

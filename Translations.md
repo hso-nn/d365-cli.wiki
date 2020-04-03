@@ -19,6 +19,10 @@ When a project is created it contains resources for translations:
 2. src/translation/Translation.ts
 3. Command/script for extraction
 
+### Dependencies
+CLI Command 'extractTranslations' extracts all translation from project TypeScript files.
+The TypeScript files using translations, needs to specify all translation files as [dependencies](https://docs.microsoft.com/en-us/dynamics365/customerengagement/on-premises/developer/web-resource-dependencies). The [Deploy command](CommandDeploy) will do this job for you.
+
 ## Extraction
 Running the [extractTranslations command](CommandExtractTranslations)
 ```powershell 

@@ -1,6 +1,6 @@
 # Translations
 
-##Translation Types
+## Translation Types
 When a project is created it will ask for a translation type and put the setting in the crm.json file:
 1. resx (default)
 

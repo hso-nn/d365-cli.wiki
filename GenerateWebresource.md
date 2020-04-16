@@ -47,17 +47,12 @@ interface [name]Props {}
 
 // eslint-disable-next-line no-unused-vars,max-lines-per-function
 const [name]: React.FC<WebresourceProps> = (props: [name]Props): JSX.Element => {
-    const [translationInitialized, setTranslationInitialized] = useState(false);
-    Translation.init({
-        relativePath: '<%= publisher %>_/<%= namespace %>/locales'
-    }).then(() => {
-        setTranslationInitialized(true);
-    });
+    const [testBoolean, setTestBoolean] = useState(false);
 
     // eslint-disable-next-line max-lines-per-function
     return (
         <>
-            {translationInitialized && <span>{Translation.translate('Language')}</span>}
+            <span>{Translation.translate('Language')}</span>
         </>
     );
 };

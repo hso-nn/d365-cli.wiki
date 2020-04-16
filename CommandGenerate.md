@@ -9,7 +9,8 @@ hso-d365 generate <schematic> [name]
 CLI Command 'generate' generates schematics. The following schematics are supported:
 1. [Entity](GenerateEntity)
 2. [Webresource](GenerateWebresource)
-3. [LicenseValidator](GenerateLicenseValidator)
+3. [Model](GenerateModel)
+4. [LicenseValidator](GenerateLicenseValidator)
 
 ### Help
 Use command

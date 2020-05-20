@@ -6,7 +6,7 @@ hso-d365 generate Model [name]
 ```
 
 ### Description
-CLI Command 'generate Model [name]' generates a Model for an existing [entity](GenerateEntity)
+CLI Command 'generate Model [name]' generates a Model for an existing [generated entity](GenerateEntity). If not present in your project code yet, please [generated the entity](GenerateEntity) first.
 The existing file src/[name]/[name].model.ts will be populated. The model file will contain all attributes for the $select and $expand part of odata.
 
 ### Generated files

@@ -8,8 +8,8 @@ You need the to be debugged webresource once to the D365 environment. Once the f
   * Check 'Enable rules'
   * Click 'Add Rule'
   * In Rule Editor (bottom) enter following lines (replace <publisher>, <namespace> by values entered during creating project. Also fix first part of the path C:\git\myFirstProject):
-    * REGEX:(?insx).+\/<publisher_\/<namespace>\/(?'foldername'[^?]*)\/(?'fname'[^?]*.js)
-    * C:\git\MyFirstProject\Webresources\dist\<publisher>_\<namespace>\${foldername}\${fname}
+    * REGEX:(?insx).+\\/yourpublisher_\\/yournamespace\\/(?'foldername'[^?]*)\\/(?'fname'[^?]*.js)
+    * C:\git\MyFirstProject\Webresources\dist\\yourpublisher_\\yournamespace\\${foldername}\\${fname}
     * Click 'Save'
   * In command line:
     ```powershell

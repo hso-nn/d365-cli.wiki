@@ -7,7 +7,7 @@ hso-d365 deploy
 
 ### Description
 CLI Command 'deploy' will [build](CommandBuild) the project distribution files and uploads them to your D365 environment.
-For this you need to setup an Azure Application registration. See steps below to set it up.
+Use the default (HSO) Application Registration or register an Application Registration in the project tenant. See steps below to set it up.
 
 ### Configure Application Registration
 1. In Azure Active Directory create Application registration

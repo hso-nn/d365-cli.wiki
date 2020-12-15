@@ -15,6 +15,12 @@ Use the default (HSO) Application Registration or register an Application Regist
 3. In Api Permissions assign Dynamics CRM (user_impersonate)
 4. Set Redirect url equal to tools/crm.json/adal/redirectUri
 
+### Force option
+Use command
+```powershell
+hso-d365 deploy --force
+```
+
 ### Help
 Use command
 ```powershell

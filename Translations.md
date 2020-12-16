@@ -26,7 +26,7 @@ The TypeScript files using translations, needs to specify all translation files 
 ## Extraction
 Running the [extractTranslations command](CommandExtractTranslations)
 ```powershell 
-npm run extractTranslations
+hso-d365 extractTranslations
 ```
 will extract translations from all Translation.translate invocations and puts them in src/translation/locales folder.
 

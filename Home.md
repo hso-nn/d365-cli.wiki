@@ -6,4 +6,4 @@ Welcome to the d365-cli wiki!
 4. [Translations](Translations)
 5. [Annotation](Annotation)
 6. [Form Util](FormUtil)
-7. [Advanced Programming](AdvancedProgramming)
+7. [Debugging](AdvancedProgramming)

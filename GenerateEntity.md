@@ -7,29 +7,33 @@ hso-d365 generate Entity [name]
 
 ### Description
 CLI Command 'generate Entity' generates an Entity.
-An entry will be added for the webpack.config.js file.
 
 ### Generated files
 Following files will be generated:
-1. src/[name]/[name].ts
-2. src/[name]/[name].form.ts
+1. src/[name]/[name].enum.ts
+2. src/[name]/[name].formContext.ts
 3. src/[name]/[name].model.ts
 4. src/[name]/[name].service.ts
+5. src/[name]/build.json
+6. src/[name]/[formName]/[formName].ts
+7. src/[name]/[formName]/[formName].form.ts
+8. src/[name]/[formName]/[formName].formContext.ts
 
-### [name].ts
-This is the root file. It mentions the function you have to add to your D365 form or ribbon:
+### [name]/[formName]/[formName].ts
+This is the root file for every form. It mentions the function you have to add to your D365 form or ribbon:
 * onLoad function for your form (take care to check the 'pass formcontext' checkbox)
 * myRibbonMethod for your ribbon
 Normally you don't touch this file that much.
 
-### [name].form.ts
+### [name]/[formName]/[formName].form.ts
 This is the file for form logic. The onLoad is the starting point for all your business logic.
 ```typescript
-import {Translation} from '../translation/Translation';
-import {AccountService} from './Account.service';
-import {AccountModel} from './Account.model';
+import {Translation} from '../../translation/Translation';
+import {AccountService} from '../Account.service';
+import {AccountModel} from '../Account.model';
+import {AccountHSOFormContext} from './AccountHSO.formContext';
 
-export class AccountForm {
+export class AccountHSOForm extends AccountHSOFormContext {
     static async onLoad(executionContext: Xrm.Events.EventContext): Promise<void> {
         const accounts: AccountModel[] = await AccountService.retrieveMultipleRecords({
             select: ['name', 'description'],

@@ -19,6 +19,9 @@ Following files will be generated:
 7. src/[name]/[formName]/[formName].form.ts
 8. src/[name]/[formName]/[formName].formContext.ts
 
+### [name]/build.json
+In this file you can turn components on/off.
+
 ### [name]/[formName]/[formName].ts
 This is the root file for every form. It mentions the function you have to add to your D365 form or ribbon:
 * onLoad function for your form (take care to check the 'pass formcontext' checkbox)

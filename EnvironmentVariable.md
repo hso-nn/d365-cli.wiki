@@ -37,7 +37,7 @@ static async onLoad(executionContext: Xrm.Events.EventContext): Promise<void> {
 ####
 
 
-### EnvironemntVariable.model.ts
+### EnvironmentVariable.model.ts
 This is a model class similar as generated for Entities. You don't have to look into this one.
 
 ### Help

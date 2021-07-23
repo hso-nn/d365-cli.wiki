@@ -9,6 +9,7 @@ npm install -g @hso/d365-cli
 * Install [Node](https://nodejs.org/en/). [Read more](#node)
 * Install [ESLint plugin](https://github.com/microsoft/vscode-eslint). [Read more](#eslint)
 * Install [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Read more](#fiddler)
+* [Configure Application Registration](#appregistration)
 
 #### <a name="node"></a>Node
 [Node](https://nodejs.org/en/) is the [Node Package Manager](https://www.npmjs.com/) used by the projects to install JavaScript/TypeScript packages
@@ -32,3 +33,10 @@ Fiddler settings:
     * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
     * In 'Bypass Fiddler for URLs that start with:' add <-loopback>;*office.net; *office365.com; *live.com;*.microsoft.com;*.microsoftonline.com;
 
+#### <a name="appregistration"></a>Configure Application Registration
+By default the project uses an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app) provided by [HSO](https://hso.com), which is multi-tenant and will be fine for most projects.
+If an IT department does not allow that, they have to create an Application Registration and you have to embed that one in your project:
+1. In Azure Active Directory create an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
+2. In API Permissions assign Dynamics CRM (user_imporsonate)
+3. Set Redirect url equal to the project tools/crm.json/adal/redirectUri
+4. Copy client Id and put in the project tools/crm.json (adal/clientId)

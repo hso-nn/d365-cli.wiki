@@ -1,4 +1,4 @@
-# Advanced Programming
+# Debugging
 
 Since it is very hard to upload the javascript files after every change, it is easier to serve local files using [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Fiddler](https://www.telerik.com/fiddler/fiddler-classic) has the [Fiddler AutoResponder](https://docs.telerik.com/fiddler/knowledgebase/autoresponder) to serve local files.
 

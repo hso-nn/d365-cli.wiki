@@ -15,7 +15,7 @@ npm install -g @hso/d365-cli
 [Node](https://nodejs.org/en/) is the [Node Package Manager](https://www.npmjs.com/) used by the projects to install JavaScript/TypeScript packages
 
 #### <a name="eslint"></a>ESLint
-When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time   
+When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time.
 
 #### <a name="fiddler"></a>Fiddler
 [Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. It is a proxy and will serve local files instead of server files. Fiddler needs some settings in general and rules for every project. See [Debugging](Debugging) for adding rules.

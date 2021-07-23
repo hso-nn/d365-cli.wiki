@@ -1,6 +1,6 @@
 # CLI Commands
 
-After installation CLI Commands are done on the command line
+After installation CLI Commands are done on the command line. The command line root is the Webresources folder where the package.json is
 ```powershell
 hso-d365 <command> [options]
 ```

@@ -22,6 +22,7 @@ Fiddler settings:
 * Start Fiddler and click 'Tools' and 'Options...'
 * Click 'HTTPS' tab
     * Select 'Capture HTTPS CONNECTs', 'Decrypt HTTPS traffic', 'Ignore server certificate errors (unsafe)
+    * Select '...from browsers only' in dropdown
     * In 'Skip descryption for the following hosts:' add
         *.microfost.com;
         *.microsoftonline.com;

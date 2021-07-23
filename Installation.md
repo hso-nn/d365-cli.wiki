@@ -19,6 +19,7 @@ When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, 
 
 #### <a name="fiddler"></a>Fiddler
 [Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. It is a proxy and will serve local files instead of server files. Fiddler needs some settings in general and rules for every project. See [Debugging](Debugging) for adding rules.
+
 Fiddler settings:
 * Start Fiddler and click 'Tools' and 'Options...'
 * Click 'HTTPS' tab

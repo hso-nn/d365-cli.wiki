@@ -2,7 +2,7 @@
 
 Since it is very hard to upload the javascript files after every change, it is easier to serve local files using [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Fiddler](https://www.telerik.com/fiddler/fiddler-classic) has the [Fiddler AutoResponder](https://docs.telerik.com/fiddler/knowledgebase/autoresponder) to serve local files.
 
-You need the to be debugged webresource once to the D365 environment. Once the file is deployed, it is possible to point to a local file instead of the D365 environment file:
+The to be debugged webresource needs to be deployed once to the D365 environment. Once the file is deployed, it is possible to point to a local file instead of the D365 environment file:
   * As preparation run in command line and copy the two generated lines:
     ```powershell
       hso-d365 showFiddlerRule

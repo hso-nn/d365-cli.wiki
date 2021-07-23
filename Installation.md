@@ -17,4 +17,4 @@ npm install -g @hso/d365-cli
 When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time   
 
 #### <a name="fiddler"></a>Fiddler
-[Fiddler](https://www.telerik.com/fiddler/fiddler-classic)is recommended for debugging. See also [Debugging](Debugging)
+[Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. See also [Debugging](Debugging)

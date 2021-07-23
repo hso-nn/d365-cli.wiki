@@ -17,4 +17,18 @@ npm install -g @hso/d365-cli
 When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time   
 
 #### <a name="fiddler"></a>Fiddler
-[Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. See also [Debugging](Debugging)
+[Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. Fiddler needs some settings in general and rules for every project. See [Debugging](Debugging) for adding rules.
+Fiddler settings:
+* Start Fiddler and click 'Tools' and 'Options...'
+* Click 'HTTPS' tab
+    * Select 'Capture HTTPS CONNECTs', 'Decrypt HTTPS traffic', 'Ignore server certificate errors (unsafe)
+    * In 'Skip descryption for the following hosts:' add
+        *.microfost.com;
+        *.microsoftonline.com;
+        *.live.com;
+        *.office.net;
+* Click 'Connections' tab
+    * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
+    * In 'Bypass Fiddler for URLs that start with:' add
+        * <-loopback>;*office.net; *office365.com; *live.com;*.microsoft.com;*.microsoftonline.com;
+

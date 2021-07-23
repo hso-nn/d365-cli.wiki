@@ -1,6 +1,6 @@
 # CLI Commands
 
-After installation CLI Commands are done on the command line. Project specific commands should be done on the project root folder, which is the Webresources folder. This is where package.json file is.
+After installation CLI Commands are done on the command line. In [Visual Studio Code](https://code.visualstudio.com/download) you can open a Terminal. Project specific commands should be done on the project root folder, which is the Webresources folder. This is where package.json file is.
 
 ```powershell
 hso-d365 <command> [options]

@@ -36,7 +36,7 @@ Fiddler settings:
 
 #### <a name="appregistration"></a>Configure Application Registration
 By default the project uses an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app) provided by [HSO](https://hso.com), which is multi-tenant and will be fine for most projects.
-If an IT department does not allow that, they have to create an Application Registration and you have to embed that one in your project:
+If an IT department does not allow that, they have to create an Application Registration in their own tenant and the project needs the clientId and Redirect url:
 1. In Azure Active Directory create an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 2. In API Permissions assign Dynamics CRM (user_imporsonate)
 3. Set Redirect url equal to the project tools/crm.json/adal/redirectUri

@@ -28,4 +28,4 @@ npm install -g @hso/d365-cli
      ],
      ```
      
-Recommended for debugging: [Fiddler](https://www.telerik.com/fiddler). See also [Debugging](Debugging)
+Recommended for debugging: [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). See also [Debugging](Debugging)

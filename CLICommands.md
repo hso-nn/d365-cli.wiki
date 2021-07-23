@@ -1,6 +1,7 @@
 # CLI Commands
 
-After installation CLI Commands are done on the command line. The command line root is the Webresources folder where the package.json is
+After installation CLI Commands are done on the command line. Project specific commands should be done on the project root folder, which is the Webresources folder. This is where package.json file is.
+
 ```powershell
 hso-d365 <command> [options]
 ```

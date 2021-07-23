@@ -30,6 +30,5 @@ Fiddler settings:
         *.office.net;
 * Click 'Connections' tab
     * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
-    * In 'Bypass Fiddler for URLs that start with:' add
-        * <-loopback>;*office.net; *office365.com; *live.com;*.microsoft.com;*.microsoftonline.com;
+    * In 'Bypass Fiddler for URLs that start with:' add <-loopback>;*office.net; *office365.com; *live.com;*.microsoft.com;*.microsoftonline.com;
 

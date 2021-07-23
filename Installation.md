@@ -6,7 +6,7 @@ npm install -g @hso/d365-cli
 ```
 
 ### Prerequisites
-* Please install [Node](https://nodejs.org/en/). The cli and projects will use the [Node Package Manager](https://www.npmjs.com/)
+* Please have [Node](https://nodejs.org/en/) installed. The projects will use the [Node Package Manager](https://www.npmjs.com/) to install JavaScript/TypeScript packages
 * When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE
     * Please have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time
     * In Visual Studio Code extensions list right-click ESLint extension and click 'Extension Settings'

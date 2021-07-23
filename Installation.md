@@ -9,7 +9,7 @@ npm install -g @hso/d365-cli
 * Please have [node](#node) installed
 
 
-## <a name="node"></a>Node
+#### <a name="node"></a>Node
 * Please have [Node](https://nodejs.org/en/) installed. The projects will use the [Node Package Manager](https://www.npmjs.com/) to install JavaScript/TypeScript packages
 
 

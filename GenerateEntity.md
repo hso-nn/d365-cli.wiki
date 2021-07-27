@@ -1,12 +1,13 @@
-# CLI Command generate Entity [name]
+# CLI Command generate Entity <name> [--skipForms]
 
 ### Command
 ```powershell
-hso-d365 generate Entity [name]
+hso-d365 generate Entity <name> [--skipForms]
 ```
 
 ### Description
 CLI Command 'generate Entity' generates an Entity.
+The flag --skipForms is optional. When set, the command will not generate the forms files and <name>.formContext.ts file.
 
 ### Generated files
 Following files will be generated:

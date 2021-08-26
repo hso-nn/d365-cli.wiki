@@ -109,6 +109,22 @@ const filters: Filter[] = [{
 const me = await WebApi.executeAction('WhoAmI');
 ```
 
+```TypeScript
+interface FindLocationData {
+    AddressLine: string;
+    PostalCode: string;
+}
+interface FindLocationResult {
+    Locations: string;
+}
+const locationData: FindLocationData = {
+    AddressLine: 'Kalverstraat 1',
+    PostalCode: '1012'
+};
+const result = await WebApi.executeAction('FindLocation', locationData) as unknown as FindLocationResult;
+const locations = result.Locations;
+```
+
 ### disassociateEntity
 See [Associate and disassociate entities](https://docs.microsoft.com/en-us/powerapps/developer/common-data-service/webapi/associate-disassociate-entities-using-web-api)
 #### params

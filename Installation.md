@@ -18,7 +18,12 @@ npm install -g @hso/d365-cli
 When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://github.com/microsoft/vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://github.com/microsoft/vscode-eslint) is for build time.
 
 #### <a name="fiddler"></a>Fiddler
-[Fiddler](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. It is a proxy and will serve local files instead of server files. Fiddler needs some settings in general and rules for every project. See [Debugging](Debugging) for adding rules.
+[Fiddler Classic](https://www.telerik.com/fiddler/fiddler-classic) is recommended for debugging. It is a proxy and will serve local files instead of server files. Fiddler needs some settings in general and rules for every project. See [Debugging](Debugging) for adding rules.
+
+Installing Fiddler Classic may be hard, since you need to pass some registration. To easy this, you can use [Chocolately](https://chocolatey.org/).
+```PowerShell
+choco install fiddler
+```
 
 Fiddler settings:
 * Start Fiddler and click 'Tools' and 'Options...'

@@ -10,8 +10,9 @@ CLI Command 'generate' generates schematics. The following schematics are suppor
 1. [Entity](GenerateEntity)
 2. [Webresource](GenerateWebresource)
 3. [Model](GenerateModel)
-4. [LicenseValidator](GenerateLicenseValidator)
-5. [EnvironmentVariable](EnvironmentVariable)
+4. [GlobalOptionSets](generateGlobalOptionSets)
+5. [LicenseValidator](GenerateLicenseValidator)
+6. [EnvironmentVariable](EnvironmentVariable)
 
 ### Help
 Use command

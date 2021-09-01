@@ -9,6 +9,7 @@ npm install -g @hso/d365-cli
 * Install [Node](https://nodejs.org/en/). [Read more](#node)
 * Install [ESLint plugin](https://github.com/microsoft/vscode-eslint). [Read more](#eslint)
 * Install [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Read more](#fiddler)
+* [Configure Visual Studio Code](#visualstudiocode)
 * [Configure Application Registration](#appregistration)
 
 #### <a name="node"></a>Node
@@ -38,6 +39,23 @@ Fiddler settings:
 * Click 'Connections' tab
     * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
     * In 'Bypass Fiddler for URLs that start with:' add <-loopback>;*office.net; *office365.com; *live.com;*.microsoft.com;*.microsoftonline.com;
+
+#### <a name="visualstudiocode"></a>Configure Visual Studio Code
+Running the CLI commands in Visual Studio Code will give an error, since PowerShell by default restricts running scripts unless the execution policy is changed. This can be done by following steps:
+1. Open Visual Studio Code
+2. Press ctrl + shift + p)
+3. Type "settings.json" and select option to edit the settings.json
+4. Add following part inside the brackets
+```JSON
+"terminal.integrated.profiles.windows": {
+  "PowerShell": {
+    "source": "PowerShell",
+    "icon": "terminal-powershell",
+    "args": ["-ExecutionPolicy", "Bypass"]
+  }
+},
+"terminal.integrated.defaultProfile.windows": "PowerShell",
+```
 
 #### <a name="appregistration"></a>Configure Application Registration
 By default the project uses an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app) provided by [HSO](https://hso.com), which is multi-tenant and will be fine for most projects.

@@ -62,5 +62,6 @@ By default the project uses an [Application Registration](https://docs.microsoft
 If an IT department does not allow that, they have to create an Application Registration in their own tenant and the project needs the clientId and Redirect url:
 1. In Azure Active Directory create an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 2. In API Permissions assign Dynamics CRM (user_imporsonate)
-3. Set Redirect url equal to the project tools/crm.json/adal/redirectUri
-4. Copy client Id and put in the project tools/crm.json (adal/clientId)
+3. In Authentication switch on both 'Access tokens (used for implicit flows)' and 'ID tokens (used for implicit and hybrid flows)'
+4. Set Redirect url equal to the project tools/crm.json/adal/redirectUri
+5. Copy client Id and put in the project tools/crm.json (adal/clientId)

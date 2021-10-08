@@ -22,4 +22,4 @@ The to be debugged webresource needs to be deployed once to the D365 environment
   * Now refresh D365 and your local file will be served.
 
 ### Microsoft Services
-If your Microsoft services like Outlook and Teams are no longer working while using Fiddler. Make sure you have configured the [Fiddler options](#fiddler) correctly. 
+If your Microsoft services like Outlook and Teams are no longer working while using Fiddler, make sure you have configured the [Fiddler options](Installation#fiddler) correctly. 

@@ -53,7 +53,7 @@ Fiddler settings:
 Running the CLI commands in Visual Studio Code will give an error, since PowerShell by default restricts running scripts unless the execution policy is changed. This can be done by following steps:
 1. Open Visual Studio Code
 2. Press ctrl + shift + p)
-3. Type "settings.json" and select option to edit the settings.json
+3. Type "settings.json" and select option 'Preferences: Open Settings (JSON)' to edit the settings.json
 4. Add following part inside the brackets
 ```JSON
 "terminal.integrated.profiles.windows": {

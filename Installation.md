@@ -62,6 +62,7 @@ Running the CLI commands in Visual Studio Code will give an error, since PowerSh
 },
 "terminal.integrated.defaultProfile.windows": "PowerShell",
 ```
+Please make sure you make this change in the Global and not in your own workspace.
 
 #### <a name="appregistration"></a>Configure Application Registration
 By default the project uses an [Application Registration](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app) provided by [HSO](https://hso.com), which is multi-tenant and will be fine for most projects.

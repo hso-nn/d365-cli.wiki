@@ -6,7 +6,7 @@ npm install -g @hso/d365-cli
 ```
 
 ### Prerequisites
-* Install [Node](https://nodejs.org/en/). Select the LTS Version. (Long Term Support). [Read more](#node)
+* Install [Node](https://nodejs.org/en/). Select the LTS Version (Long Term Support). [Read more](#node)
 * Install [ESLint plugin](https://github.com/microsoft/vscode-eslint). [Read more](#eslint)
 * Install [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Read more](#fiddler)
 * [Configure Visual Studio Code](#visualstudiocode)

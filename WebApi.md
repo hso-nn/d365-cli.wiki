@@ -121,7 +121,7 @@ const locationData: FindLocationData = {
     AddressLine: 'Kalverstraat 1',
     PostalCode: '1012'
 };
-const result = await WebApi.executeAction('FindLocation', locationData) as unknown as FindLocationResult;
+const result = await WebApi.executeAction('FindLocation', locationData) as FindLocationResult;
 const locations = result.Locations;
 ```
 

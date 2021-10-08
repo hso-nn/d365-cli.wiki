@@ -37,6 +37,7 @@ Fiddler settings:
         *.live.com;
         *.office.net;
 ![FiddlerHttps](https://user-images.githubusercontent.com/10650072/136516175-7b3da923-8be6-49d0-9678-ac87775dc583.PNG)
+
 * Click 'Connections' tab
     * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
     * In 'Bypass Fiddler for URLs that start with:' add

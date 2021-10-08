@@ -36,6 +36,7 @@ Fiddler settings:
         *.microsoftonline.com;
         *.live.com;
         *.office.net;
+![FiddlerHttps](https://user-images.githubusercontent.com/10650072/136516175-7b3da923-8be6-49d0-9678-ac87775dc583.PNG)
 * Click 'Connections' tab
     * Select 'Reuse client connections', 'Reuse server connections', 'Act as system proxy on startup', 'Monitor all connections', 'DefaultLAN'
     * In 'Bypass Fiddler for URLs that start with:' add
@@ -45,6 +46,7 @@ Fiddler settings:
         *live.com;
         *.microsoft.com;
         *.microsoftonline.com;
+![FiddlerConnections](https://user-images.githubusercontent.com/10650072/136516178-402cd6b7-82a6-4e21-9b56-1f3d1f52a791.PNG)
 
 #### <a name="visualstudiocode"></a>Configure Visual Studio Code
 Running the CLI commands in Visual Studio Code will give an error, since PowerShell by default restricts running scripts unless the execution policy is changed. This can be done by following steps:

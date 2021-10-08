@@ -7,10 +7,6 @@ hso-d365 deploy
 
 ### Description
 CLI Command 'deploy' will [build](CommandBuild) the project distribution files and uploads them to your D365 environment.
-Before deployment be sure the files are built by using the following command:
-```powershell
-npm run build:prod
-```
 
 ### Force option
 Use command

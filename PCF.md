@@ -31,5 +31,4 @@ The @hso/d365-cli wraps the PowerApps CLI (PAC). There are several reasons for t
 ### Deploy
 The PAC way of deployment is using the solution package. It's possible during development to deploy a component.
 For that you can use: hso-d365 deploy.
-
 You need to setup an [environment connection](https://docs.microsoft.com/en-us/powerapps/developer/component-framework/import-custom-controls#connecting-to-your-environment)

@@ -1,5 +1,5 @@
 # BETA VERSION
-### Be aware that this is a beta version. All PCF documentation is here for now and will be rearranged when out of beta version.
+### Be aware that this is a beta version. All PCF documentation is bundled here for now and will be rearranged when out of beta version.
 
 # PCF [PowerApps Component Framework](https://docs.microsoft.com/en-us/powerapps/developer/component-framework/overview)
 

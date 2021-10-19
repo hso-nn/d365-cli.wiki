@@ -26,7 +26,7 @@ The @hso/d365-cli wraps the PowerApps CLI (PAC). There are several reasons for t
 * Solutions/bin folder contains import packages for Dataverse
 
 ### Debugging
-* Use: hso-d365 showFiddlerRule
+* Browse to PCF map and use command: hso-d365 showFiddlerRule
 
 ### Deploy
 The PAC way of deployment is using the solution package. It's possible during development to deploy a component.

@@ -7,6 +7,7 @@ npm install -g @hso/d365-cli
 
 ### Prerequisites
 * Install [Node](https://nodejs.org/en/). Select the LTS Version (Long Term Support). [Read more](#node)
+* Install [Python](https://www.python.org/)
 * Install [ESLint plugin](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). [Read more](#eslint)
 * Install [Fiddler](https://www.telerik.com/fiddler/fiddler-classic). [Read more](#fiddler)
 * [Configure Visual Studio Code](#visualstudiocode)
@@ -14,6 +15,12 @@ npm install -g @hso/d365-cli
 
 #### <a name="node"></a>Node
 [Node](https://nodejs.org/en/) is the [Node Package Manager](https://www.npmjs.com/) used by the projects to install JavaScript/TypeScript packages
+
+#### <a name="python"></a>Python
+Python is used by nodes-sass. Install can be done via choco, Visual Studio Installer, etc.
+```PowerShell
+choco install fiddler
+```
 
 #### <a name="eslint"></a>ESLint
 When using [Visual Studio Code](https://code.visualstudio.com/download) as IDE, have Visual Studio Code [ESLint plugin](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) installed. The projects have an [ESLint Configuration](https://eslint.org/docs/user-guide/configuring/#configuring-eslint) to lint/validate the code build and compile time. The [ESLint plugin](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) is for build time.

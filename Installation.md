@@ -19,7 +19,7 @@ npm install -g @hso/d365-cli
 #### <a name="python"></a>Python
 Python is used by nodes-sass. Install can be done via choco, Visual Studio Installer, etc.
 ```PowerShell
-choco install fiddler
+choco install python
 ```
 
 #### <a name="eslint"></a>ESLint

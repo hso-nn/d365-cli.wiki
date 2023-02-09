@@ -1,4 +1,4 @@
-# CLI Command generate Model [name]
+# CLI Command generate GlobalOptionSets
 
 ### Command
 ```powershell

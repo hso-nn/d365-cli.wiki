@@ -2,7 +2,8 @@
 
 ### Command
 ```powershell
-hso-d365 generate Webresource [name]
+hso-d365 generate Webresource [name] [--template Template] 
+# Type Template: 'React' | 'HTML'
 ```
 
 ### Description

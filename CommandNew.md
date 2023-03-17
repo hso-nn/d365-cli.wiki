@@ -2,7 +2,8 @@
 
 ### Command
 ```powershell
-hso-d365 new <project>
+hso-d365 new <project> [--environment a] [--solution_deploy b] [--solution_generate c] 
+                       [--solution_pcf d] [--publisher_name e] [--publisher_prefix f] [--namespace g]
 ```
 
 ### Description

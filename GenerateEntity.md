@@ -1,4 +1,4 @@
-# CLI Command generate Entity <name> [--skipForms]
+# CLI Command generate Entity <name> [--skipForms] [--entityLogicalName x]
 
 ### Command
 ```powershell

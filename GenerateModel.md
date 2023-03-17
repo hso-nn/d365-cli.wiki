@@ -2,7 +2,7 @@
 
 ### Command
 ```powershell
-hso-d365 generate Model [name]
+hso-d365 generate Model [name] [--entityLogicalName x]
 ```
 
 ### Description

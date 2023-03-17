@@ -1,8 +1,8 @@
-# CLI Command generate Entity <name> [--skipForms] [--entityLogicalName x]
+# CLI Command generate Entity <name>
 
 ### Command
 ```powershell
-hso-d365 generate Entity <name> [--skipForms]
+hso-d365 generate Entity <name> [--skipForms] [--entityLogicalName x]
 ```
 
 ### Description

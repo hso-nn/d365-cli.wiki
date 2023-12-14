@@ -7,4 +7,3 @@ Welcome to the d365-cli wiki!
 5. [Annotation](Annotation)
 6. [Form Util](FormUtil)
 7. [Debugging](Debugging)
-8. [PCF](PCF) (beta)
